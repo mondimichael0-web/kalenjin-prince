@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kalenjin Prince</title>
+<style>
+body{
+    font-family: Arial;
+    background:black;
+    color:white;
+    text-align:center;
+}
+h1{
+    color:red;
+}
+button{
+    padding:10px;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>KALENJIN PRINCE</h1>
+<p>Welcome to my official page</p>
+
+<button onclick="alert('Follow me on TikTok @kalenjin__prince')">
+Follow Me
+</button>
+
+</body>
+</html>
